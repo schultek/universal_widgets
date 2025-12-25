@@ -1,0 +1,20 @@
+name: universal_widgets
+description: A starting point for Dart libraries or applications.
+version: 1.0.0
+
+environment:
+  sdk: ^3.10.0-0.0.beta
+
+dependencies:
+  data_assets: ^0.19.6
+  flutter:
+    sdk: flutter
+  hooks: ^1.0.0
+  jaspr: ^0.22.0
+  meta: ^1.17.0
+  path: ^1.9.1
+  record_use: ^0.4.2
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.6
